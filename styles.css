@@ -1,0 +1,29 @@
+@font-face {
+    font-family: Fake Identity;
+    src: url("../font/Fake\ Identity.ttf");
+}
+
+h1{
+    color:green;
+    letter-spacing: 20px;
+    word-spacing :20px;
+    font-family:"Fake Identity    " ;
+}
+p{
+    text-indent: 50px;
+    text-align: center;
+    writing-mode: vertical-lr;
+    font-weight: bolder;
+}
+h2{
+    text-decoration: overline;
+}
+h3{
+   text-decoration: line-through;
+}
+h4{
+   text-decoration: underline;
+}
+img{
+    clip-path: polygon(50% 0%, 80% 10%, 100% 35%, 100% 70%, 80% 90%, 50% 100%, 20% 90%, 0% 70%, 0% 35%, 20% 10%);
+}
